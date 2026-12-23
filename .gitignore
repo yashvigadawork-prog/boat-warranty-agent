@@ -1,0 +1,7 @@
+private/
+*.pdf
+.DS_Store
+.claude/
+.env
+*.key
+chat_history*
