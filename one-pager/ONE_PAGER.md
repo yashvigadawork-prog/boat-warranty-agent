@@ -14,4 +14,4 @@
 
 **Business case (all estimates, sources in deck/pitch_deck_content.md):** AI cost per call about Rs 21.60 (4 min x $0.06 x Rs 90) against about Rs 95 for a human call. At 10,000 calls a month with 60% finished without a human: about Rs 3.54 lakh saved a month, payback under 1 month.
 
-**Folder:** prompt_english_v8.md (the live prompt; the Hindi lines are marked for translation inside Bolna), tools/ (tool JSON, key removed), test_log/ (eval set).
+**Folder:** prompt_english_v8.md (the live prompt) and prompt_hindi_lines.md (the Hindi spoken lines), tools/ (tool JSON, key removed), test_log/ (eval set).
